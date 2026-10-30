@@ -296,6 +296,16 @@
                                                                    <http://www.w3.org/2004/02/skos/core#prefLabel> "Inland waterways"@en .
 
 
+###  https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach
+<https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach> rdf:type owl:NamedIndividual ,
+                                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                                      <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/transport-mode/coach> ;
+                                                                      owl:deprecated "true"^^xsd:boolean ;
+                                                                      <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/transport-mode/road-transport> ;
+                                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/transport-mode> ;
+                                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Long-distance coach"@en .
+
+
 ###  https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-rail
 <https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-rail> rdf:type owl:NamedIndividual ,
                                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
@@ -420,7 +430,9 @@
                                                                  <http://www.w3.org/2004/02/skos/core#narrower> <https://w3id.org/mobilitydcat-ap/transport-mode/bus> ,
                                                                                                                 <https://w3id.org/mobilitydcat-ap/transport-mode/car> ,
                                                                                                                 <https://w3id.org/mobilitydcat-ap/transport-mode/coach> ,
+                                                                                                                <https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach> ,
                                                                                                                 <https://w3id.org/mobilitydcat-ap/transport-mode/motorcycle> ,
+                                                                                                                <https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus> ,
                                                                                                                 <https://w3id.org/mobilitydcat-ap/transport-mode/truck> ;
                                                                  <http://www.w3.org/2004/02/skos/core#prefLabel> "Road transport"@en ;
                                                                  <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://w3id.org/mobilitydcat-ap/transport-mode> .
@@ -433,6 +445,16 @@
                                                                      <http://www.w3.org/2004/02/skos/core#definition> "Seasonal or terrain‑specific transport (e.g., on snow or ice)"@en ;
                                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/transport-mode> ;
                                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Seasonal transport"@en .
+
+
+###  https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus
+<https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus> rdf:type owl:NamedIndividual ,
+                                                                       <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                              <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/transport-mode/bus> ;
+                                                              owl:deprecated "true"^^xsd:boolean ;
+                                                              <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/transport-mode/road-transport> ;
+                                                              <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/transport-mode> ;
+                                                              <http://www.w3.org/2004/02/skos/core#prefLabel> "Shuttle bus"@en .
 
 
 ###  https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-ferry

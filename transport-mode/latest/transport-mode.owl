@@ -453,6 +453,20 @@
     
 
 
+    <!-- https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/coach"/>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/road-transport"/>
+        <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode"/>
+        <skos:prefLabel xml:lang="en">Long-distance coach</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
     <!-- https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-rail -->
 
 
@@ -627,7 +641,9 @@
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/bus"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/car"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/coach"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/motorcycle"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/truck"/>
         <skos:prefLabel xml:lang="en">Road transport</skos:prefLabel>
         <skos:topConceptOf rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode"/>
@@ -644,6 +660,20 @@
         <skos:definition xml:lang="en">Seasonal or terrain‑specific transport (e.g., on snow or ice)</skos:definition>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode"/>
         <skos:prefLabel xml:lang="en">Seasonal transport</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/bus"/>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode/road-transport"/>
+        <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/transport-mode"/>
+        <skos:prefLabel xml:lang="en">Shuttle bus</skos:prefLabel>
     </owl:NamedIndividual>
     
 

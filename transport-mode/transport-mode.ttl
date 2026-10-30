@@ -46,7 +46,8 @@
   skos:prefLabel "Road transport"@en;
   skos:definition "Movement of people or goods using vehicles operating on public roads."@en;
   skos:narrower <https://w3id.org/mobilitydcat-ap/transport-mode/car>, <https://w3id.org/mobilitydcat-ap/transport-mode/motorcycle>,
-    <https://w3id.org/mobilitydcat-ap/transport-mode/bus>, <https://w3id.org/mobilitydcat-ap/transport-mode/coach>,
+    <https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus>, <https://w3id.org/mobilitydcat-ap/transport-mode/bus>,
+    <https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach>, <https://w3id.org/mobilitydcat-ap/transport-mode/coach>,
     <https://w3id.org/mobilitydcat-ap/transport-mode/truck>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/transport-mode>;
   skos:topConceptOf <https://w3id.org/mobilitydcat-ap/transport-mode> .
@@ -63,9 +64,23 @@
   skos:broader <https://w3id.org/mobilitydcat-ap/transport-mode/road-transport>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/transport-mode> .
 
+<https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus> a skos:Concept;
+  skos:prefLabel "Shuttle bus"@en;
+  owl:deprecated true;
+  dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/transport-mode/bus>;
+  skos:broader <https://w3id.org/mobilitydcat-ap/transport-mode/road-transport>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/transport-mode> .
+
 <https://w3id.org/mobilitydcat-ap/transport-mode/bus> a skos:Concept;
   skos:prefLabel "Bus"@en;
   skos:definition "Road vehicle designed for carrying multiple passengers on fixed or flexible routes"@en;
+  skos:broader <https://w3id.org/mobilitydcat-ap/transport-mode/road-transport>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/transport-mode> .
+
+<https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach> a skos:Concept;
+  skos:prefLabel "Long-distance coach"@en;
+  owl:deprecated true;
+  dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/transport-mode/coach>;
   skos:broader <https://w3id.org/mobilitydcat-ap/transport-mode/road-transport>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/transport-mode> .
 

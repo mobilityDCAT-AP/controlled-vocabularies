@@ -530,6 +530,29 @@
     "@value" : "Inland waterways"
   } ]
 }, {
+  "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://purl.org/dc/terms/isReplacedBy" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/coach"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/road-transport"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Long-distance coach"
+  } ]
+}, {
   "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-rail",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
@@ -807,7 +830,11 @@
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/coach"
   }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/long-distance-coach"
+  }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/motorcycle"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/truck"
   } ],
@@ -837,6 +864,29 @@
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Seasonal transport"
+  } ]
+}, {
+  "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-bus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://purl.org/dc/terms/isReplacedBy" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/bus"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/road-transport"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Shuttle bus"
   } ]
 }, {
   "@id" : "https://w3id.org/mobilitydcat-ap/transport-mode/shuttle-ferry",
