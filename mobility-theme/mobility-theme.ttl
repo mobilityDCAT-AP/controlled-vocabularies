@@ -29,7 +29,7 @@
     "Ed Ooms (NDW)"@en, "Christian Rantzow von Huth (Vejdirektoratet)"@en;
   owl:versionInfo "2.0.0"@en;
   owl:versionIRI <https://w3id.org/mobilitydcat-ap/mobility-theme/2.0.0>;
-  owl:priorVersion <https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.1>;
+  owl:priorVersion <https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.2>;
   dct:license <https://creativecommons.org/licenses/by/4.0/>;
   <http://purl.org/ontology/bibo/status> "Published Controlled Vocabulary"@en .
 
@@ -432,7 +432,11 @@
 <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations> a
     skos:Concept;
   skos:prefLabel "Filling and charging stations"@en;
-  skos:narrower <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations>,
+  skos:narrower <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-charging-points-for-electric-vehicles>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/prices-of-filling-stations-and-charging-stations>;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category>;
@@ -632,7 +636,8 @@
 <https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data> a skos:Concept;
   skos:prefLabel "Real-time traffic data"@en;
   skos:narrower <https://w3id.org/mobilitydcat-ap/mobility-theme/traffic-volume>, <https://w3id.org/mobilitydcat-ap/mobility-theme/speed>,
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/traffic-speed>, <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/traffic-speed>, <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/current-travel-times>, <https://w3id.org/mobilitydcat-ap/mobility-theme/current-road-travel-times>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-travel-times>, <https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-road-travel-times>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/expected-delays>, <https://w3id.org/mobilitydcat-ap/mobility-theme/expected-road-traffic-delays>,
@@ -657,6 +662,13 @@
   skos:prefLabel "Traffic speed"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2022/670/oj> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues> a
+    skos:Concept;
+  skos:prefLabel "Location and length of queues"@en;
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
+  owl:deprecated true;
+  dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues>
   a skos:Concept;
@@ -751,7 +763,7 @@
   skos:prefLabel "Parameters needed to calculate costs"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   owl:deprecated true;
-  dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-fuel-consumption-of-conventional-and-alternative-fuels>;
+  dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-energy-fuel-consumption>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-energy-fuel-consumption>
@@ -779,7 +791,8 @@
 <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services>
   a skos:Concept;
   skos:prefLabel "Public transport and on-demand services"@en;
-  skos:narrower <https://w3id.org/mobilitydcat-ap/mobility-theme/facility-location-and-features>,
+  skos:narrower <https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-location-and-features>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/facility-location-and-features>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-geometry-and-map-layout>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/facility-geometry-and-map-layout>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-status-of-features>,
@@ -798,7 +811,6 @@
     <https://w3id.org/mobilitydcat-ap/mobility-theme/common-fare-products>, <https://w3id.org/mobilitydcat-ap/mobility-theme/special-fare-products>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/basic-commercial-conditions>, <https://w3id.org/mobilitydcat-ap/mobility-theme/purchase-information>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/purchase-and-reservation-information>,
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/existence-of-assistance-services>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/historic-travel-and-traffic-data-and-delays>,
@@ -980,14 +992,6 @@
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges>
-  a skos:Concept;
-  skos:prefLabel "Defaut transfer times at interchanges"@en;
-  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category>;
-  owl:deprecated true;
-  dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges>;
-  <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
-
 <https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges>
   a skos:Concept;
   skos:prefLabel "Default transfer times at interchanges"@en;
@@ -1092,6 +1096,8 @@
 <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-and-hiring-services> a skos:Concept;
   skos:prefLabel "Sharing and Hiring Services"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category>;
+  owl:deprecated true;
+  dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>
@@ -1135,47 +1141,46 @@
   dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/service-locations-and-stations>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-stations> a skos:Concept;
-  skos:prefLabel "Car-hiring Stations"@en;
+<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-stations> skos:prefLabel
+    "Car-hiring Stations"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   owl:deprecated true;
   dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/service-locations-and-stations>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/e-scooter-sharing-locations-and-stations>
-  a skos:Concept;
   skos:prefLabel "E-scooter Sharing Locations and stations"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   owl:deprecated true;
   dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/service-locations-and-stations>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/car-sharing-availability> a skos:Concept;
-  skos:prefLabel "Car-sharing Availability"@en;
+<https://w3id.org/mobilitydcat-ap/mobility-theme/car-sharing-availability> skos:prefLabel
+    "Car-sharing Availability"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   owl:deprecated true;
   dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/service-vehicle-fleet-description>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/service-real-time-availability>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-sharing-availability> a skos:Concept;
-  skos:prefLabel "Bike sharing Availability"@en;
+<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-sharing-availability> skos:prefLabel
+    "Bike sharing Availability"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   owl:deprecated true;
   dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/service-vehicle-fleet-description>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/service-real-time-availability>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-availability> a skos:Concept;
-  skos:prefLabel "Car-hiring Availability"@en;
+<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-availability> skos:prefLabel
+    "Car-hiring Availability"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   owl:deprecated true;
   dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/service-vehicle-fleet-description>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/service-real-time-availability>;
   <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-hiring-availability> a skos:Concept;
-  skos:prefLabel "Bike-hiring Availability"@en;
+<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-hiring-availability> skos:prefLabel
+    "Bike-hiring Availability"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category>;
   owl:deprecated true;
   dct:isReplacedBy <https://w3id.org/mobilitydcat-ap/mobility-theme/service-vehicle-fleet-description>,
@@ -1235,6 +1240,31 @@
 <https://w3id.org/mobilitydcat-ap/mobility-theme/other> skos:prefLabel "Other"@en;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category> .
 
+<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-stations> a skos:Concept;
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/e-scooter-sharing-locations-and-stations>
+  a skos:Concept;
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/car-sharing-availability> a skos:Concept;
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-sharing-availability> a skos:Concept;
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-availability> a skos:Concept;
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-hiring-availability> a skos:Concept;
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
 <https://w3id.org/mobilitydcat-ap/mobility-theme/e-scooter-sharing-availability> a
     skos:Concept;
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
@@ -1287,7 +1317,6 @@
     <https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data>, <https://w3id.org/mobilitydcat-ap/mobility-theme/general-information-for-trip-planning>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-scheduled-transport>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services>,
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-non-scheduled-transport>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-and-hiring-services>, <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/air-and-space-travel>, <https://w3id.org/mobilitydcat-ap/mobility-theme/waterways-and-water-bodies>,
@@ -1349,7 +1378,7 @@
     <https://w3id.org/mobilitydcat-ap/mobility-theme/accidents-and-incidents>, <https://w3id.org/mobilitydcat-ap/mobility-theme/poor-road-conditions>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/road-weather-conditions>, <https://w3id.org/mobilitydcat-ap/mobility-theme/traffic-volume>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/speed>, <https://w3id.org/mobilitydcat-ap/mobility-theme/traffic-speed>,
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues>,
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues>, <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/current-travel-times>, <https://w3id.org/mobilitydcat-ap/mobility-theme/current-road-travel-times>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-travel-times>, <https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-road-travel-times>,
     <https://w3id.org/mobilitydcat-ap/mobility-theme/expected-delays>, <https://w3id.org/mobilitydcat-ap/mobility-theme/expected-road-traffic-delays>,
@@ -1603,6 +1632,22 @@
     <https://w3id.org/mobilitydcat-ap/mobility-theme/parking-service-and-rest-area-information>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
+<https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points>
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations>
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-charging-points-for-electric-vehicles>
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations>
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
 <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations>
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
@@ -1692,6 +1737,10 @@
 <https://w3id.org/mobilitydcat-ap/mobility-theme/traffic-speed> skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
+<https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues> skos:broader
+    <https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
 <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues>
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
@@ -1753,6 +1802,10 @@
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/estimated-travel-times-for-multimodal-trip-planning>
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/general-information-for-trip-planning>;
+  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
+
+<https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-location-and-features>
+  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/facility-location-and-features> skos:broader
@@ -1856,10 +1909,6 @@
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges>
-  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services>;
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
 <https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges>
   skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
@@ -1928,30 +1977,6 @@
     <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
-<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-stations> skos:broader
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/e-scooter-sharing-locations-and-stations>
-  skos:broader <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/car-sharing-availability> skos:broader
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-sharing-availability> skos:broader
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/car-hiring-availability> skos:broader
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/bike-hiring-availability> skos:broader
-    <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services>;
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
 <https://w3id.org/mobilitydcat-ap/mobility-theme/static-road-network-data> skos:inScheme
     <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
@@ -1971,18 +1996,6 @@
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations> skos:inScheme
     <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points>
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations>
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-charging-points-for-electric-vehicles>
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations>
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/freight-and-logistics> skos:inScheme
     <https://w3id.org/mobilitydcat-ap/mobility-theme> .
@@ -2006,9 +2019,6 @@
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services>
-  skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
-
-<https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-location-and-features>
   skos:inScheme <https://w3id.org/mobilitydcat-ap/mobility-theme> .
 
 <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-and-hiring-services> skos:inScheme

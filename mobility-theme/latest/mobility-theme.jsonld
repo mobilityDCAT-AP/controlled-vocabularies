@@ -186,7 +186,7 @@
     "@id" : "http://www.w3.org/2004/02/skos/core#ConceptScheme"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.1"
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.2"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/2.0.0"
@@ -351,6 +351,8 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"
@@ -398,6 +400,8 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"
@@ -1039,8 +1043,6 @@
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"
   }, {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges"
-  }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/dynamic-traffic-signs-and-regulations"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"
@@ -1218,6 +1220,8 @@
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues"
   }, {
@@ -1427,34 +1431,6 @@
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Default transfer times at interchanges"
-  } ]
-}, {
-  "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://data.europa.eu/r5r/applicableLegislation" : [ {
-    "@id" : "http://data.europa.eu/eli/reg_del/2024/490/oj"
-  } ],
-  "http://purl.org/dc/terms/isReplacedBy" : [ {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges"
-  } ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
-  } ],
-  "http://www.w3.org/2002/07/owl#deprecated" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
-    "@value" : "true"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#broader" : [ {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category"
-  }, {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
-    "@language" : "en",
-    "@value" : "Defaut transfer times at interchanges"
   } ]
 }, {
   "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/direction-of-travel-on-reversible-lanes",
@@ -1882,9 +1858,17 @@
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"
   } ],
   "http://www.w3.org/2004/02/skos/core#narrower" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-charging-points-for-electric-vehicles"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations"
+  }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/prices-of-filling-stations-and-charging-stations"
   } ],
@@ -2230,6 +2214,8 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"
@@ -2256,6 +2242,8 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"
@@ -2263,6 +2251,31 @@
   "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
     "@language" : "en",
     "@value" : "Location and conditions of filling stations"
+  } ]
+}, {
+  "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://purl.org/dc/terms/isReplacedBy" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#broader" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel" : [ {
+    "@language" : "en",
+    "@value" : "Location and length of queues"
   } ]
 }, {
   "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues",
@@ -2700,7 +2713,7 @@
     "@id" : "http://data.europa.eu/eli/reg_del/2024/490/oj"
   } ],
   "http://purl.org/dc/terms/isReplacedBy" : [ {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-fuel-consumption-of-conventional-and-alternative-fuels"
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-energy-fuel-consumption"
   } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
@@ -3349,8 +3362,6 @@
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges"
   }, {
-    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges"
-  }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/disruptions-delays-cancellations"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/environmental-standards-for-vehicles"
@@ -3406,6 +3417,8 @@
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-accessibility-and-paths-within-facility"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-geometry-and-map-layout"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-location-and-features"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-status-of-features"
   }, {
@@ -3591,6 +3604,8 @@
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/expected-delays"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/expected-road-traffic-delays"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues"
   }, {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues"
   }, {
@@ -4157,8 +4172,15 @@
   "http://data.europa.eu/r5r/applicableLegislation" : [ {
     "@id" : "http://data.europa.eu/eli/reg_del/2024/490/oj"
   } ],
+  "http://purl.org/dc/terms/isReplacedBy" : [ {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services"
+  } ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "http://www.w3.org/2004/02/skos/core#Concept"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category"
@@ -4494,6 +4516,8 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#broader" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"
+  }, {
+    "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services"
   } ],
   "http://www.w3.org/2004/02/skos/core#inScheme" : [ {
     "@id" : "https://w3id.org/mobilitydcat-ap/mobility-theme"

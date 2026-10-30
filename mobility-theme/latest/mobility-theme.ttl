@@ -23,7 +23,7 @@
                                                    <http://purl.org/dc/terms/publisher> "NAPCORE Task 4.4"@en ;
                                                    <http://purl.org/dc/terms/title> "Mobility Theme"@en ;
                                                    <http://purl.org/ontology/bibo/status> "Published Controlled Vocabulary"@en ;
-                                                   owl:priorVersion <https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.1> ;
+                                                   owl:priorVersion <https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.2> ;
                                                    owl:versionInfo "2.0.0"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category> .
 
@@ -228,7 +228,8 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                                                           <http://data.europa.eu/eli/reg_del/2022/670/oj> ;
                                                                                                         <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations> ;
                                                                                                         owl:deprecated "true"^^xsd:boolean ;
-                                                                                                        <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ;
+                                                                                                        <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
+                                                                                                                                                      <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations> ;
                                                                                                         <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
                                                                                                         <http://www.w3.org/2004/02/skos/core#prefLabel> "Availability of charging points for electric vehicles"@en .
 
@@ -249,7 +250,8 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                    <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2022/670/oj> ;
                                                                                    <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations> ;
                                                                                    owl:deprecated "true"^^xsd:boolean ;
-                                                                                   <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ;
+                                                                                   <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
+                                                                                                                                 <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations> ;
                                                                                    <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
                                                                                    <http://www.w3.org/2004/02/skos/core#prefLabel> "Availability of filling stations"@en .
 
@@ -537,7 +539,6 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                         <http://www.w3.org/2004/02/skos/core#narrower> <https://w3id.org/mobilitydcat-ap/mobility-theme/air-and-space-travel> ,
                                                                                                                        <https://w3id.org/mobilitydcat-ap/mobility-theme/cycle-network-data> ,
                                                                                                                        <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
-                                                                                                                       <https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges> ,
                                                                                                                        <https://w3id.org/mobilitydcat-ap/mobility-theme/dynamic-traffic-signs-and-regulations> ,
                                                                                                                        <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations> ,
                                                                                                                        <https://w3id.org/mobilitydcat-ap/mobility-theme/freight-and-logistics> ,
@@ -626,6 +627,7 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                            <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations> ,
                                                                                                                            <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points> ,
                                                                                                                            <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations> ,
+                                                                                                                           <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues> ,
                                                                                                                            <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues> ,
                                                                                                                            <https://w3id.org/mobilitydcat-ap/mobility-theme/location-of-delivery-areas> ,
                                                                                                                            <https://w3id.org/mobilitydcat-ap/mobility-theme/location-of-tolling-stations> ,
@@ -729,18 +731,6 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                                        <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services> ;
                                                                                          <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
                                                                                          <http://www.w3.org/2004/02/skos/core#prefLabel> "Default transfer times at interchanges"@en .
-
-
-###  https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges
-<https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges> rdf:type owl:NamedIndividual ,
-                                                                                                 <http://www.w3.org/2004/02/skos/core#Concept> ;
-                                                                                        <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> ;
-                                                                                        <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges> ;
-                                                                                        owl:deprecated "true"^^xsd:boolean ;
-                                                                                        <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category> ,
-                                                                                                                                      <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services> ;
-                                                                                        <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
-                                                                                        <http://www.w3.org/2004/02/skos/core#prefLabel> "Defaut transfer times at interchanges"@en .
 
 
 ###  https://w3id.org/mobilitydcat-ap/mobility-theme/direction-of-travel-on-reversible-lanes
@@ -936,8 +926,12 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                                   <http://data.europa.eu/eli/reg_del/2022/670/oj> ;
                                                                                 <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category> ;
                                                                                 <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
-                                                                                <http://www.w3.org/2004/02/skos/core#narrower> <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations> ,
+                                                                                <http://www.w3.org/2004/02/skos/core#narrower> <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-charging-points-for-electric-vehicles> ,
+                                                                                                                               <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations> ,
+                                                                                                                               <https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations> ,
                                                                                                                                <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations> ,
+                                                                                                                               <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points> ,
+                                                                                                                               <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations> ,
                                                                                                                                <https://w3id.org/mobilitydcat-ap/mobility-theme/prices-of-filling-stations-and-charging-stations> ;
                                                                                 <http://www.w3.org/2004/02/skos/core#prefLabel> "Filling and charging stations"@en .
 
@@ -1095,7 +1089,8 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                                                <http://data.europa.eu/eli/reg_del/2022/670/oj> ;
                                                                                              <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations> ;
                                                                                              owl:deprecated "true"^^xsd:boolean ;
-                                                                                             <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ;
+                                                                                             <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
+                                                                                                                                           <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations> ;
                                                                                              <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
                                                                                              <http://www.w3.org/2004/02/skos/core#prefLabel> "Location and conditions of charging points"@en .
 
@@ -1106,9 +1101,21 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                               <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2022/670/oj> ;
                                                                                               <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations> ;
                                                                                               owl:deprecated "true"^^xsd:boolean ;
-                                                                                              <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ;
+                                                                                              <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
+                                                                                                                                            <https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations> ;
                                                                                               <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
                                                                                               <http://www.w3.org/2004/02/skos/core#prefLabel> "Location and conditions of filling stations"@en .
+
+
+###  https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues
+<https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues> rdf:type owl:NamedIndividual ,
+                                                                                         <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                                                <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues> ;
+                                                                                owl:deprecated "true"^^xsd:boolean ;
+                                                                                <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
+                                                                                                                              <https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data> ;
+                                                                                <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
+                                                                                <http://www.w3.org/2004/02/skos/core#prefLabel> "Location and length of queues"@en .
 
 
 ###  https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues
@@ -1313,7 +1320,7 @@ rdfs:description rdf:type owl:AnnotationProperty .
 <https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-costs> rdf:type owl:NamedIndividual ,
                                                                                                 <http://www.w3.org/2004/02/skos/core#Concept> ;
                                                                                        <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> ;
-                                                                                       <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-fuel-consumption-of-conventional-and-alternative-fuels> ;
+                                                                                       <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-energy-fuel-consumption> ;
                                                                                        owl:deprecated "true"^^xsd:boolean ;
                                                                                        <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
                                                                                                                                      <https://w3id.org/mobilitydcat-ap/mobility-theme/general-information-for-trip-planning> ;
@@ -1609,7 +1616,6 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/common-fare-products> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/connection-links> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges> ,
-                                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/disruptions-delays-cancellations> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/environmental-standards-for-vehicles> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/existence-of-assistance-services> ,
@@ -1638,6 +1644,7 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/special-fare-products> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-accessibility-and-paths-within-facility> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-geometry-and-map-layout> ,
+                                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-location-and-features> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-status-of-features> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/timetables-static> ,
                                                                                                                                          <https://w3id.org/mobilitydcat-ap/mobility-theme/transport-operator-vehicle-fleet-description> ,
@@ -1722,6 +1729,7 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/current-travel-times> ,
                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/expected-delays> ,
                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/expected-road-traffic-delays> ,
+                                                                                                                        <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues> ,
                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues> ,
                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-road-travel-times> ,
                                                                                                                         <https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-travel-times> ,
@@ -1985,6 +1993,8 @@ rdfs:description rdf:type owl:AnnotationProperty .
 <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-and-hiring-services> rdf:type owl:NamedIndividual ,
                                                                                        <http://www.w3.org/2004/02/skos/core#Concept> ;
                                                                               <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> ;
+                                                                              <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services> ;
+                                                                              owl:deprecated "true"^^xsd:boolean ;
                                                                               <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category> ;
                                                                               <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
                                                                               <http://www.w3.org/2004/02/skos/core#prefLabel> "Sharing and Hiring Services"@en .
@@ -2138,7 +2148,8 @@ rdfs:description rdf:type owl:AnnotationProperty .
                                                                                         <http://data.europa.eu/r5r/applicableLegislation> <http://data.europa.eu/eli/reg_del/2024/490/oj> ;
                                                                                         <http://purl.org/dc/terms/isReplacedBy> <https://w3id.org/mobilitydcat-ap/mobility-theme/facility-location-and-features> ;
                                                                                         owl:deprecated "true"^^xsd:boolean ;
-                                                                                        <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ;
+                                                                                        <http://www.w3.org/2004/02/skos/core#broader> <https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category> ,
+                                                                                                                                      <https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services> ;
                                                                                         <http://www.w3.org/2004/02/skos/core#inScheme> <https://w3id.org/mobilitydcat-ap/mobility-theme> ;
                                                                                         <http://www.w3.org/2004/02/skos/core#prefLabel> "Stop facilities location and features"@en .
 

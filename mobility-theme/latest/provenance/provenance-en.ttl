@@ -15,7 +15,7 @@
 	 prov:wasAttributedTo :agent8;
 	 prov:wasAttributedTo :agent9;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
-	 prov:wasRevisionOf <https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.1>;
+	 prov:wasRevisionOf <https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.2>;
 .
 :agent0 a prov:Agent; foaf:name "Benjamin Witsch (AustriaTech)".
 :agent1 a prov:Agent; foaf:name "Julien Martineau (NGI)".

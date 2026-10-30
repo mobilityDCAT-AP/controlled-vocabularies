@@ -27,7 +27,7 @@
         <terms:publisher xml:lang="en">NAPCORE Task 4.4</terms:publisher>
         <terms:title xml:lang="en">Mobility Theme</terms:title>
         <bibo:status xml:lang="en">Published Controlled Vocabulary</bibo:status>
-        <owl:priorVersion rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.1"/>
+        <owl:priorVersion rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/1.1.2"/>
         <owl:versionInfo xml:lang="en">2.0.0</owl:versionInfo>
         <skos:hasTopConcept rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category"/>
     </owl:Ontology>
@@ -370,6 +370,7 @@
         <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
         <skos:prefLabel xml:lang="en">Availability of charging points for electric vehicles</skos:prefLabel>
     </owl:NamedIndividual>
@@ -399,6 +400,7 @@
         <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
         <skos:prefLabel xml:lang="en">Availability of filling stations</skos:prefLabel>
     </owl:NamedIndividual>
@@ -786,7 +788,6 @@
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/air-and-space-travel"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/cycle-network-data"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
-        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/dynamic-traffic-signs-and-regulations"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/freight-and-logistics"/>
@@ -879,6 +880,7 @@
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-of-delivery-areas"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-of-tolling-stations"/>
@@ -986,22 +988,6 @@
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
         <skos:prefLabel xml:lang="en">Default transfer times at interchanges</skos:prefLabel>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges -->
-
-
-    <owl:NamedIndividual rdf:about="https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges">
-        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-        <r5r:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_del/2024/490/oj"/>
-        <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges"/>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category"/>
-        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services"/>
-        <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
-        <skos:prefLabel xml:lang="en">Defaut transfer times at interchanges</skos:prefLabel>
     </owl:NamedIndividual>
     
 
@@ -1265,8 +1251,12 @@
         <r5r:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_del/2022/670/oj"/>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-charging-points-for-electric-vehicles"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/availability-of-filling-stations-and-charging-stations"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-charging-points"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-conditions-of-filling-stations"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/prices-of-filling-stations-and-charging-stations"/>
         <skos:prefLabel xml:lang="en">Filling and charging stations</skos:prefLabel>
     </owl:NamedIndividual>
@@ -1481,6 +1471,7 @@
         <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
         <skos:prefLabel xml:lang="en">Location and conditions of charging points</skos:prefLabel>
     </owl:NamedIndividual>
@@ -1496,8 +1487,24 @@
         <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-characteristics-of-filling-stations-and-charging-stations"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/filling-and-charging-stations"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
         <skos:prefLabel xml:lang="en">Location and conditions of filling stations</skos:prefLabel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues"/>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/real-time-traffic-data"/>
+        <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
+        <skos:prefLabel xml:lang="en">Location and length of queues</skos:prefLabel>
     </owl:NamedIndividual>
     
 
@@ -1782,7 +1789,7 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-costs">
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
         <r5r:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_del/2024/490/oj"/>
-        <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-fuel-consumption-of-conventional-and-alternative-fuels"/>
+        <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/parameters-needed-to-calculate-energy-fuel-consumption"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/general-information-for-trip-planning"/>
@@ -2178,7 +2185,6 @@
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/common-fare-products"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/connection-links"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/default-transfer-times-at-interchanges"/>
-        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/defaut-transfer-times-at-interchanges"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/disruptions-delays-cancellations"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/environmental-standards-for-vehicles"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/existence-of-assistance-services"/>
@@ -2207,6 +2213,7 @@
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/special-fare-products"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-accessibility-and-paths-within-facility"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-geometry-and-map-layout"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-location-and-features"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/stop-facilities-status-of-features"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/timetables-static"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/transport-operator-vehicle-fleet-description"/>
@@ -2319,6 +2326,7 @@
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/current-travel-times"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/expected-delays"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/expected-road-traffic-delays"/>
+        <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-queues"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/location-and-length-of-traffic-queues"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-road-travel-times"/>
         <skos:narrower rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/predicted-travel-times"/>
@@ -2678,6 +2686,8 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-and-hiring-services">
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
         <r5r:applicableLegislation rdf:resource="http://data.europa.eu/eli/reg_del/2024/490/oj"/>
+        <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/sharing-hiring-and-renting-services"/>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-category"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
         <skos:prefLabel xml:lang="en">Sharing and Hiring Services</skos:prefLabel>
@@ -2876,6 +2886,7 @@
         <terms:isReplacedBy rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/facility-location-and-features"/>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/data-content-sub-category"/>
+        <skos:broader rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme/public-transport-and-on-demand-services"/>
         <skos:inScheme rdf:resource="https://w3id.org/mobilitydcat-ap/mobility-theme"/>
         <skos:prefLabel xml:lang="en">Stop facilities location and features</skos:prefLabel>
     </owl:NamedIndividual>
