@@ -5,3 +5,4 @@ template
 tools
 *.sh
 !run.sh
+.venv

@@ -51,7 +51,7 @@ else
 	if [ "$APPLY_TREE" = "true" ]; then
 		TREE_SCRIPT="./generate_description_en_tree.py"
 		if [ -f "$TREE_SCRIPT" ]; then
-			ACTIVATE_SCRIPT="./.venv/Scripts/activate"
+			ACTIVATE_SCRIPT="./.venv/bin/activate"
 
 			if [ ! -f "$ACTIVATE_SCRIPT" ]; then
 				echo "Warning: $ACTIVATE_SCRIPT not found, skipping description tree generation for $VOCABULARY"
